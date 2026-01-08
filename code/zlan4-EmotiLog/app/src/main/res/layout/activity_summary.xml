@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+             android:orientation="vertical"
+             android:layout_width="match_parent"
+             android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/text_summary_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daily Summary"
+        android:fontFamily="@font/itim"
+        android:textColor="@color/title"
+        android:textSize="39sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:background="@color/background"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/text_total_clicks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:text="Total Emotions Logged: 0"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:background="@color/background" />
+
+    <ListView
+        android:id="@+id/list_summary"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/button_back_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:textSize="15sp"
+        android:layout_margin="16dp" />
+
+</LinearLayout>
